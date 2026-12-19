@@ -79,40 +79,48 @@ function Article() {
     }
   };
 
-  return (
-    <div>
-      <Link to="/">← 記事一覧に戻る</Link>
+   return (
+    <div className="article-page">
+      <article className="article-card">
 
-      <h1>{article.title}</h1>
+        <h1 className="article-title">
+          {article.title}
+        </h1>
 
-      <p>投稿者：{article.author}</p>
+        <div className="article-meta">
+          <p>
+            {article.author} / {article.createdAt}
+          </p>
 
-      <p>投稿日：{article.createdAt}</p>
+          {isOwner && (
+            <div className="article-actions">
+              <Link
+                to={`/edit/${article.id}`}
+                className="article-edit"
+              >
+                編集
+              </Link>
 
-      <hr />
-
-      {/* Markdown形式で本文を表示 */}
-      <ReactMarkdown>
-        {article.content || ""}
-      </ReactMarkdown>
-
-      {/* ログイン中かつ投稿者本人だけ表示 */}
-      {isOwner && (
-        <div style={{ marginTop: "24px" }}>
-          <Link to={`/edit/${article.id}`}>
-            編集
-          </Link>
-
-          <button
-            onClick={handleDelete}
-            style={{ marginLeft: "16px" }}
-          >
-            削除
-          </button>
+              <button
+                onClick={handleDelete}
+                className="article-delete"
+              >
+                削除
+              </button>
+            </div>
+          )}
         </div>
-      )}
+
+        <hr className="article-divider" />
+
+        <div className="article-content">
+          <ReactMarkdown>
+            {article.content || ""}
+          </ReactMarkdown>
+        </div>
+
+      </article>
     </div>
   );
 }
-
 export default Article;

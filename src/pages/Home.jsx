@@ -45,22 +45,23 @@ function Home() {
       }}>
         TechShare 技術記事一覧
       </h1>
-      {/* 記事検索 */}
-<input
-  type="text"
-  placeholder="記事を検索..."
-  value={searchQuery}
-  onChange={(e) => setSearchQuery(e.target.value)}
-  style={{
-    width: "100%",
-    padding: "12px",
-    fontSize: "16px",
-    marginBottom: "24px",
-    border: "1px solid #ddd",
-    borderRadius: "8px",
-    boxSizing: "border-box"
-  }}
-/>
+    {/* 記事検索 */}
+<div className="search-box">
+  <input
+    type="text"
+    placeholder="記事を検索..."
+    value={searchQuery}
+    onChange={(e) => setSearchQuery(e.target.value)}
+  />
+
+  <button
+    type="button"
+    onClick={() => setSearchQuery(searchQuery)}
+    className="search-button"
+  >
+    検索
+  </button>
+</div>
 
       {/* 2列のグリッド */}
       <div style={{

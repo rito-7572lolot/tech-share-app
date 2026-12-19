@@ -6,9 +6,11 @@ export default function Layout() {
 
   return (
     <div className="min-h-screen bg-gray-50">
-      <header className="bg-white shadow-sm">
-         <div className="max-w-5xl mx-auto px-4 py-4 flex justify-between items-center">
-           <Link to="/" className="text-2xl font-bold text-blue-600">TechShare</Link>
+      <header className="site-header">
+         <div className="site-header-inner">
+           <Link to="/" className="text-2xl font-bold text-blue-600">
+  TeachShare
+</Link>
            <div className="flex items-center gap-4">
             {user ? (
               <>
