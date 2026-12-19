@@ -53,7 +53,7 @@ function Home() {
     value={searchQuery}
     onChange={(e) => setSearchQuery(e.target.value)}
   />
-
+</div>
       {/* 2列のグリッド */}
       <div style={{
         display: "grid",
