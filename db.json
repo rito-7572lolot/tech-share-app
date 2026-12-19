@@ -1,0 +1,20 @@
+{
+  "articles": [
+    {
+      "id": "1",
+      "title": "React Hooksの完全理解",
+      "content": "## useStateとは\n状態を管理するためのフックです。。。",
+      "author": "Tech Taro",
+      "createdAt": "2026-05-14"
+    },
+    {
+      "id": "2",
+      "title": "HTMLとCSSの違い",
+      "content": "HTMLは構造、CSSはデザインを担当します。",
+      "category": "HTML・CSS",
+      "author": "yama hanako",
+      "createdAt": "2026-12-15"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
