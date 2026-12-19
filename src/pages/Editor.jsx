@@ -29,7 +29,7 @@ function Editor() {
   useEffect(() => {
     if (!id || !user) return;
 
-    fetch(`http://localhost:3000/articles/${id}`)
+    fetch(`${import.meta.env.VITE_API_URL}/articles/${id}`)
       .then((response) => {
         if (!response.ok) {
           throw new Error("記事が見つかりません");
@@ -79,8 +79,8 @@ function Editor() {
     try {
       const response = await fetch(
         id
-          ? `http://localhost:3000/articles/${id}`
-          : "http://localhost:3000/articles",
+  ? `${import.meta.env.VITE_API_URL}/articles/${id}`
+  : `${import.meta.env.VITE_API_URL}/articles`,
         {
           method: id ? "PATCH" : "POST",
           headers: {

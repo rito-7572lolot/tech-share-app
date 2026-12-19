@@ -13,7 +13,7 @@ function Home() {
 } = useSearch(articles);
   // APIから記事を全件取得
   useEffect(() => {
-    fetch("http://localhost:3000/articles")
+    fetch(`${import.meta.env.VITE_API_URL}/articles`)
       .then((res) => {
         if (!res.ok) {
           throw new Error("記事の取得に失敗しました");

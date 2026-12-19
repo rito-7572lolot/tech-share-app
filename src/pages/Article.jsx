@@ -23,7 +23,7 @@ function Article() {
 
   // APIから記事を1件取得
   useEffect(() => {
-    fetch(`http://localhost:3000/articles/${id}`)
+    fetch(`${import.meta.env.VITE_API_URL}/articles/${id}`)
       .then((response) => {
         if (!response.ok) {
           throw new Error("記事が見つかりません");
@@ -61,12 +61,12 @@ function Article() {
     if (!result) return;
 
     try {
-      const response = await fetch(
-        `http://localhost:3000/articles/${article.id}`,
-        {
-          method: "DELETE"
-        }
-      );
+     const response = await fetch(
+  `${import.meta.env.VITE_API_URL}/articles/${article.id}`,
+  {
+    method: "DELETE"
+  }
+);
 
       if (!response.ok) {
         throw new Error("削除に失敗しました");
