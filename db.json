@@ -3,7 +3,7 @@
     {
       "id": "1",
       "title": "React Hooksの完全理解",
-      "content": "## useStateとは\n状態を管理するためのフックです。。。",
+      "content": "## useStateとは\nReactの状態を管理するためのフックです。\n\n- 状態を保存できる\n- 状態が変わると画面が更新される\n- コンポーネント内で使用できる\n\n## useEffectとは\n副作用を扱うためのフックです。\n\n- API通信\n- データ取得\n- 画面表示後の処理\n\nReact Hooksを使うことで、効率よくアプリを開発できます。",
       "author": "Tech Taro",
       "createdAt": "2026-05-14"
     },
@@ -16,12 +16,12 @@
       "createdAt": "2026-12-15"
     },
     {
-  "id": "3",
-  "title": "Talwind CSSで爆速コーティング",
-  "content": "## Tailwind CSSとは\nTailwind CSSは、クラスを使ってデザインを作成できるCSSフレームワークです。\n\n## メリット\n- CSSを書く量を減らせる\n- レスポンシブデザインに対応しやすい\n- デザインを統一しやすい\n\n## まとめ\nReactと組み合わせることで、効率よくUIを作成できます。",
-  "author": "Front Engineer",
-  "createdAt": "2026-05-15"
-}
+      "id": "3",
+      "title": "Tailwind CSSで爆速コーディング",
+      "content": "## Tailwind CSSとは\nTailwind CSSは、クラスを使ってデザインを作成できるCSSフレームワークです。\n\n## メリット\n- CSSを書く量を減らせる\n- レスポンシブデザインに対応しやすい\n- デザインを統一しやすい\n\n## まとめ\nReactと組み合わせることで、効率よくUIを作成できます。",
+      "author": "Front Engineer",
+      "createdAt": "2026-05-15"
+    }
   ],
   "$schema": "./node_modules/json-server/schema.json"
 }
