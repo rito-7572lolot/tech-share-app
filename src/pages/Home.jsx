@@ -54,15 +54,6 @@ function Home() {
     onChange={(e) => setSearchQuery(e.target.value)}
   />
 
-  <button
-    type="button"
-    onClick={() => setSearchQuery(searchQuery)}
-    className="search-button"
-  >
-    検索
-  </button>
-</div>
-
       {/* 2列のグリッド */}
       <div style={{
         display: "grid",
